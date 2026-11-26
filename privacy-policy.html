@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — VoiceKey Whisper</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+    line-height: 1.6;
+    color: #1c1c1e;
+  }
+  h1 {
+    font-size: 28px;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: #6e6e73;
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 20px;
+    margin-top: 36px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #e5e5e7;
+    padding-bottom: 8px;
+  }
+  p, li {
+    font-size: 16px;
+  }
+  ul {
+    padding-left: 22px;
+  }
+  a {
+    color: #007aff;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .box {
+    background: #f5f5f7;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+  }
+  code {
+    background: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  footer {
+    margin-top: 60px;
+    color: #6e6e73;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">VoiceKey Whisper &middot; Last updated: November 2026</p>
+
+<div class="box">
+  <p><strong>Short version:</strong> We (the developer) do not run any servers and never receive your voice recordings, transcriptions, or API key. With the <strong>on-device</strong> engine, your audio never leaves your iPhone. With the <strong>cloud</strong> engine, your audio is sent directly from your device to OpenAI using your own API key. Your last few transcriptions are kept on your device only, so you can copy them again.</p>
+</div>
+
+<h2>1. What This App Does</h2>
+<p>
+  VoiceKey Whisper is a voice-to-text keyboard for iOS. When you tap the voice key, the app
+  records your voice and turns it into text using one of two engines you choose in the app:
+</p>
+<ul>
+  <li><strong>On-device:</strong> transcription runs entirely on your iPhone. No audio or text is sent anywhere.</li>
+  <li><strong>Cloud:</strong> the audio is sent directly to OpenAI's Whisper API using your own OpenAI API key.</li>
+</ul>
+<p>
+  An optional summarize feature in the in-app recorder sends the transcribed text to OpenAI's
+  Chat API to produce a shorter summary. It only runs when you tap it.
+</p>
+
+<h2>2. Data We Collect</h2>
+<p>
+  We (the developer of VoiceKey Whisper) do not operate any servers, do not collect analytics,
+  and do not have access to any of the following:
+</p>
+<ul>
+  <li>Your voice recordings</li>
+  <li>Your transcribed text</li>
+  <li>What you type with the keyboard</li>
+  <li>Your OpenAI API key</li>
+  <li>Any usage data or analytics</li>
+</ul>
+<p>
+  The keyboard does not record, store, or send the text you type. It only inserts the text
+  you type or dictate into the field you are using.
+</p>
+
+<h2>3. Data Sent to Third Parties</h2>
+<p>
+  <strong>OpenAI (cloud engine and summarize only).</strong> When you use the cloud engine, your
+  voice recording is sent directly from your device to OpenAI's API (<code>api.openai.com</code>)
+  using the API key you provide. When you use summarize, the transcribed text is sent the same
+  way. This data transfer is governed by
+  <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI's Privacy Policy</a>
+  and <a href="https://openai.com/policies/api-data-usage-policies" target="_blank" rel="noopener">API data usage policies</a>,
+  not by us. Nothing is sent to OpenAI when you use the on-device engine.
+</p>
+<p>
+  <strong>Hugging Face (on-device engine setup only).</strong> When you choose the on-device
+  engine, the app downloads the speech model once from Hugging Face (<code>huggingface.co</code>).
+  This is an ordinary file download: no audio, text, or personal data is sent. Like any download,
+  it reveals your IP address to Hugging Face. See the
+  <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">Hugging Face Privacy Policy</a>.
+</p>
+
+<h2>4. Where Your Data Is Stored</h2>
+<ul>
+  <li><strong>API Key:</strong> Stored securely in your device's Keychain, encrypted by iOS. It never leaves your device except when sent directly to OpenAI to authenticate your requests.</li>
+  <li><strong>Audio:</strong> Saved temporarily on your device while it is transcribed, then deleted. If you cancel, it is deleted right away.</li>
+  <li><strong>Recent transcriptions:</strong> Your last 10 transcriptions from the past 7 days are stored on your device only, in storage shared between the app and its keyboard, so you can copy a text again if it was not inserted. Older ones are removed automatically. You can delete one or all of them at any time in the app. They are not uploaded or synced anywhere.</li>
+  <li><strong>Clipboard:</strong> A finished transcription is also copied to your clipboard so you can paste it.</li>
+  <li><strong>On-device speech model:</strong> Stored on your device after the one-time download.</li>
+  <li><strong>Settings</strong> (engine, language, keyboard layout, filler-word filter): Stored locally on your device only.</li>
+</ul>
+
+<h2>5. Microphone Access and Full Access</h2>
+<p>
+  iOS does not let keyboards use the microphone, so recording happens in the VoiceKey Whisper
+  app. When you turn on voice input, the app keeps a microphone session running in the
+  background so the keyboard can start recordings without switching apps. While it is running,
+  iOS shows the orange microphone indicator. Audio is only saved while you are actively
+  recording (between tapping the voice key and tapping it again). At all other times the
+  microphone input is discarded immediately and never saved or sent anywhere. You can stop the
+  microphone session at any time with "Turn Off" in the app.
+</p>
+<p>
+  The keyboard asks for "Full Access" only so it can talk to the app (to start and stop
+  recordings and receive the transcribed text). Normal typing works without Full Access; only
+  voice input needs it. Full Access is not used to collect what you type.
+</p>
+
+<h2>6. Third-Party Services</h2>
+<p>
+  The app only communicates with
+  <a href="https://openai.com" target="_blank" rel="noopener">OpenAI</a> (cloud engine and
+  summarize, using your own API key) and Hugging Face (one-time model download for the
+  on-device engine). We do not integrate any advertising networks, analytics SDKs, or tracking
+  technologies.
+</p>
+
+<h2>7. Children's Privacy</h2>
+<p>
+  This app is not directed at children under 13, and we do not knowingly collect data from
+  children.
+</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>
+  If this policy changes, the updated version will be posted at this same URL with a new
+  "last updated" date.
+</p>
+
+<h2>9. Contact</h2>
+<p>
+  If you have questions about this privacy policy, please open an issue on the
+  <a href="https://github.com/rschlosser/voicekey-whisper/issues" target="_blank" rel="noopener">GitHub support page</a>.
+</p>
+
+<footer>
+  &copy; 2026 VoiceKey Whisper
+</footer>
+
+</body>
+</html>

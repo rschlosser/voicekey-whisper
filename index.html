@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VoiceKey Whisper Support</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+    line-height: 1.6;
+    color: #1c1c1e;
+  }
+  h1 {
+    font-size: 28px;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: #6e6e73;
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 20px;
+    margin-top: 36px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #e5e5e7;
+    padding-bottom: 8px;
+  }
+  p, li {
+    font-size: 16px;
+  }
+  ul {
+    padding-left: 22px;
+  }
+  a {
+    color: #007aff;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .box {
+    background: #f5f5f7;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+  }
+  code {
+    background: #f0f0f0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  footer {
+    margin-top: 60px;
+    color: #6e6e73;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<h1>VoiceKey Whisper</h1>
+<p class="updated">Voice-to-text keyboard for iPhone &middot; Support</p>
+
+<div class="box">
+  <p><strong>Need help or found a bug?</strong> Please
+  <a href="https://github.com/rschlosser/voicekey-whisper/issues/new">open an issue on GitHub</a>
+  and describe what happened, your iPhone model and iOS version. You can also browse
+  <a href="https://github.com/rschlosser/voicekey-whisper/issues">existing questions</a>.</p>
+</div>
+
+<h2>Getting started</h2>
+<ol>
+  <li>Open <strong>Settings &gt; General &gt; Keyboard &gt; Keyboards</strong> and tap <strong>Add New Keyboard...</strong></li>
+  <li>Choose <strong>VoiceKey Whisper</strong>.</li>
+  <li>Tap <strong>VoiceKey Whisper</strong> in the list and turn on <strong>Allow Full Access</strong>. Typing works without it; voice input needs it so the keyboard can talk to the app.</li>
+  <li>In the VoiceKey Whisper app, choose a transcription engine:
+    <ul>
+      <li><strong>On-Device</strong>: free and offline. The app downloads the speech model once (about 150 MB).</li>
+      <li><strong>Cloud</strong>: uses OpenAI Whisper with your own OpenAI API key, which you enter in the app.</li>
+    </ul>
+  </li>
+  <li>In any app, tap the globe key to switch to VoiceKey Whisper, then tap the voice key and speak.</li>
+</ol>
+
+<h2>Why does the app open when I tap the voice key?</h2>
+<p>
+  iOS does not allow keyboards to use the microphone, so recording happens in the
+  VoiceKey Whisper app. The first time (or after iOS stopped the microphone, for example
+  during a call), tapping the voice key opens the app and recording starts right away.
+  Swipe back to your app and tap the voice key again to finish. After that, recordings
+  start straight from the keyboard while the orange microphone indicator is on.
+</p>
+
+<h2>My text wasn't inserted</h2>
+<p>
+  Open the VoiceKey Whisper app: your last transcriptions are listed there with a
+  <strong>Copy</strong> button. They are also copied to the clipboard.
+</p>
+
+<h2>How do I stop the microphone?</h2>
+<p>Open the VoiceKey Whisper app and tap <strong>Turn Off</strong>.</p>
+
+<h2>Privacy</h2>
+<p>
+  The developer runs no servers and never receives your recordings, transcriptions or
+  API key. Read the full <a href="privacy-policy.html">Privacy Policy</a>.
+</p>
+
+<footer>
+  &copy; 2026 VoiceKey Whisper
+</footer>
+
+</body>
+</html>
